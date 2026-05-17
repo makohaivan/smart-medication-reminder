@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "author": "Makoha Ivan",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-ds1307",
+      "id": "rtc1",
+      "top": 0,
+      "left": 350,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [ "uno:5V",    "rtc1:VCC", "red",   [ "v0" ] ],
+    [ "uno:GND.1", "rtc1:GND", "black", [ "v0" ] ],
+    [ "uno:A4",    "rtc1:SDA", "green", [ "v0" ] ],
+    [ "uno:A5",    "rtc1:SCL", "blue",  [ "v0" ] ]
+  ]
+}
